@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KLEPONOLOGY</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfaf6;
+      color: #333;
+    }
+    header {
+      background: #fff;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header .logo {
+      font-weight: bold;
+      font-size: 1.2em;
+      color: #2f4f2f;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #2f4f2f;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .hero {
+      background: linear-gradient(to right, #e4f3e0, #fdfaf6);
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #2f4f2f;
+    }
+    .hero p {
+      font-size: 1.2em;
+      color: #555;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #2f4f2f;
+    }
+    .card p {
+      margin-top: 8px;
+      color: #555;
+      font-size: 0.95em;
+    }
+    .card .price {
+      display: block;
+      text-align: center;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #4a2c2a;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #2f4f2f;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #3b6b3b;
+    }
+    footer {
+      background: #2f4f2f;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">KLEPONOLOGY</div>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#pesan">Pesan</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>KLEPONOLOGY</h1>
+    <p>Menikmati klepon dengan tegukan</p>
+  </section>
+
+  <section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="products">
+      <div class="card">
+        <h3>Klepon Latte</h3>
+        <p>Creamy, manis, dan penuh nostalgia.</p>
+        <span class="price">Rp10.000</span>
+        <a href="https://wa.me/6285800220020?text=Halo%2C%20saya%20mau%20pesan%20Klepon%20Latte" target="_blank" class="btn">Pesan di sini</a>
+      </div>
+      <div class="card">
+        <h3>Klepon Milk</h3>
+        <p>Susu segar dengan sentuhan klepon.</p>
+        <span class="price">Rp8.000</span>
+        <a href="https://wa.me/6285800220020?text=Halo%2C%20saya%20mau%20pesan%20Klepon%20Milk" target="_blank" class="btn">Pesan di sini</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>KLEPONOLOGY menghadirkan inovasi minuman berbasis klepon, memadukan rasa tradisi dengan sentuhan modern. Cocok untuk semua kalangan yang ingin menikmati sensasi baru dari klepon.</p>
+  </section>
+
+  <section id="pesan">
+    <h2>Pesan Sekarang</h2>
+    <a href="https://wa.me/6285800220020?text=Halo%2C%20saya%20mau%20pesan" target="_blank" class="btn">Pesan di WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 KLEPONOLOGY. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</html>
